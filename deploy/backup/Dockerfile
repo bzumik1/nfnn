@@ -1,4 +1,4 @@
-FROM postgres:17.12-alpine@sha256:34261f594522cf41dfcb76aefd42b9d201098b0e6b23c9c68733f169e4218b6f
+FROM postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
 
 COPY backup.sh /usr/local/bin/nfnn-backup
 COPY revoke-restored-credentials.sql /usr/local/share/nfnn/revoke-restored-credentials.sql
