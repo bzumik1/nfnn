@@ -14,7 +14,9 @@ import { waitWhileNothingMayHappen } from './fixed-waits';
 const FINGER_Y = 420;
 const LIST_TITLE = 'Co je u\u00a0nás nového';
 const SETTLED_MS = 600;
-const TRANSITION_ENDS_WITHIN_MS = 4000;
+const PAGE_COVER_LONGEST_MS = 5000;
+const PAGE_TRANSITION_LONGEST_MS = 2000;
+const OVERLAY_REMOVED_BY_BACKSTOPS_MS = PAGE_COVER_LONGEST_MS + PAGE_TRANSITION_LONGEST_MS;
 
 const article = {
   id: '0199f3e0-0000-7000-8000-00000000c021',
@@ -242,7 +244,7 @@ test.describe('Given an administrator in the app on the home screen of a phone w
 
     await expect(page).toHaveURL(/\/sprava$/);
     await expect(page.locator('.page-transition')).toHaveCount(0, {
-      timeout: TRANSITION_ENDS_WITHIN_MS,
+      timeout: OVERLAY_REMOVED_BY_BACKSTOPS_MS,
     });
     await expect(page.getByRole('heading', { level: 1, name: 'Správa' })).toBeVisible();
   });
