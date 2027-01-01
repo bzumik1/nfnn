@@ -17,14 +17,14 @@
     "format:check": "prettier --check \"src/**/*.ts\" \"test/**/*.ts\" \"*.{json,ts}\""
   },
   "dependencies": {
-    "@modelcontextprotocol/node": "2.1.2",
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/node": "2.1.3",
+    "@modelcontextprotocol/server": "2.6.0",
     "zod": "^4.2.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
-    "@types/node": "^26.6.6",
-    "prettier": "^3.9.10",
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
     "typescript": "~6.0.3",
     "vitest": "^4.0.8"
   }
