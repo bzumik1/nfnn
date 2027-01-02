@@ -408,6 +408,7 @@ describe('Given an administrator writing a new project', () => {
   describe('when they switch to the preview', () => {
     beforeEach(async () => {
       await type(fixture, '#projects-title', 'Benefiční koncert');
+      await type(fixture, '#projects-year', '2026');
       await type(fixture, '#projects-tag', 'Pozvánka');
       await type(fixture, '#projects-perex', 'Zveme vás na koncert.');
       await type(fixture, '#projects-body', '**Hrají** děti.');
